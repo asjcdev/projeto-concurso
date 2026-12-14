@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Lei Eloy Chaves (Decreto Legislativo nº 4.682/1923) é considerada pela doutrina majoritária como o marco inicial da Previdência Social no Brasil, tendo instituído as Caixas de Aposentadorias e Pensões (CAPs) organizadas por categoria profissional em âmbito nacional.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "A Lei Eloy Chaves (1923) criou as CAPs, mas elas eram organizadas por empresa (cada estrada de ferro tinha a sua), e não por categoria profissional em âmbito nacional. A organização por categoria profissional em âmbito nacional veio com os IAPs na Era Vargas (década de 1930)."
+  },
+  {
+    "id": 2,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Constituição Federal de 1988 foi a primeira carta constitucional brasileira a instituir o conceito de Seguridade Social, integrando as ações de saúde, previdência social e assistência social.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "A CF/88 inovou ao criar o sistema integrado da Seguridade Social (art. 194), reunindo pela primeira vez sob o mesmo sistema o tripé: Saúde, Previdência Social e Assistência Social."
+  },
+  {
+    "id": 3,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Lei Orgânica da Previdência Social (LOPS — Lei nº 3.807/1960) promoveu a unificação administrativa de todos os Institutos de Aposentadorias e Pensões (IAPs) em uma única autarquia federal, denominada Instituto Nacional de Previdência Social (INPS).",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "A LOPS (Lei 3.807/1960) promoveu apenas a unificação legislativa (uniformizou as regras). A unificação administrativa, fundindo os antigos IAPs em uma única autarquia federal (o INPS), só ocorreu em 1966 pelo Decreto-Lei nº 72/1966."
+  },
+  {
+    "id": 4,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "O Instituto Nacional do Seguro Social (INSS) foi criado em 1990 mediante a fusão do Instituto de Administração Financeira da Previdência e Assistência Social (IAPAS) com o Instituto Nacional de Previdência Social (INPS).",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "O INSS foi criado pela Lei nº 8.029/1990 (regulamentada pelo Decreto nº 99.350/1990) a partir da fusão de dois órgãos do antigo SINPAS: o INPS (benefícios) e o IAPAS (arrecadação e gestão financeira)."
+  },
+  {
+    "id": 5,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Salvo no caso de direito adquirido, não é permitido o recebimento conjunto de aposentadoria e auxílio por incapacidade temporária pelo segurado do Regime Geral de Previdência Social (RGPS).",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Conforme art. 124, inciso I, da Lei nº 8.213/91, salvo no caso de direito adquirido, não é permitido o recebimento conjunto de aposentadoria e auxílio por incapacidade temporária (antigo auxílio-doença)."
+  },
+  {
+    "id": 6,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É vedado ao segurado do Regime Geral de Previdência Social (RGPS) receber conjuntamente mais de um auxílio-acidente, salvo se os acidentes de trabalho que deram origem aos benefícios tiverem ocorrido em datas distintas.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Conforme art. 124, inciso V, da Lei nº 8.213/91, é absolutamente vedado o recebimento conjunto de mais de um auxílio-acidente. Não existe exceção para acidentes ocorridos em datas distintas."
+  },
+  {
+    "id": 7,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É vedada a acumulação de mais de uma pensão por morte deixada por cônjuge ou companheiro no âmbito do mesmo regime de previdência social, ressalvadas as pensões do mesmo instituidor decorrentes do exercício de cargos acumuláveis na forma da Constituição Federal.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "Art. 24, caput, da EC nº 103/2019. É vedada a acumulação de mais de uma pensão por morte deixada por cônjuge/companheiro no mesmo regime, ressalvadas as pensões do mesmo instituidor decorrentes de cargos acumuláveis."
+  },
+  {
+    "id": 8,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Na hipótese de acumulação lícita de pensão por morte deixada por cônjuge ou companheiro no Regime Geral de Previdência Social (RGPS) com aposentadoria concedida no âmbito desse mesmo regime, será assegurada a percepção do valor integral de ambos os benefícios, sem qualquer redutor.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "Conforme art. 24, § 1º e § 2º da EC nº 103/2019, na acumulação lícita de pensão por morte com aposentadoria, o segurado recebe 100% do benefício de maior valor, e sobre o segundo aplica-se uma escala redutora por faixas salariais."
+  },
+  {
+    "id": 9,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É vedado o recebimento conjunto de seguro-desemprego com qualquer benefício de prestação continuada da Previdência Social, exceto pensão por morte ou auxílio-acidente.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 124, parágrafo único, da Lei nº 8.213/91. É vedada a percepção conjunta do seguro-desemprego com benefício previdenciário, excetuados expressamente a pensão por morte e o auxílio-acidente."
+  },
+  {
+    "id": 10,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990 (Lei Orgânica da Saúde), a iniciativa privada pode participar do Sistema Único de Saúde (SUS) em caráter complementar, tendo preferência as entidades filantrópicas e as sem fins lucrativos.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 199, § 1º da CF/88 e arts. 24 e 25 da Lei nº 8.080/1990. A assistência à saúde é livre à iniciativa privada e pode participar do SUS de forma complementar, com preferência para entidades filantrópicas e sem fins lucrativos."
+  }
+]

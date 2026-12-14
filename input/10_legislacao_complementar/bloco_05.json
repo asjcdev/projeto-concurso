@@ -1,0 +1,82 @@
+[
+  {
+    "id": 41,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, para o estabelecimento de valores a serem transferidos a Estados, Distrito Federal e Municípios, será utilizada a combinação de critérios como o perfil demográfico da região, o perfil epidemiológico da população a ser coberta e as características quantitativas e qualitativas da rede de saúde na área.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 35 da Lei nº 8.080/1990: Critérios técnicos de rateio de recursos do SUS para Estados, DF e Municípios."
+  },
+  {
+    "id": 42,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Constituição Federal de 1937, outorgada durante o Estado Novo, extinguiu os Institutos de Aposentadorias e Pensões (IAPs) criados na década de 1930, substituindo-os imediatamente por um regime único de capitalização privada obrigatória.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "A CF/1937 manteve e expandiu os IAPs; a unificação só ocorreu em 1966 com a criação do INPS."
+  },
+  {
+    "id": 43,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, o processo de planejamento e orçamento do Sistema Único de Saúde (SUS) será descendente, partindo do nível federal até o local, ouvidos seus órgãos deliberativos, de forma a impor aos municípios as metas definidas exclusivamente pela União.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "Art. 36 da Lei nº 8.080/1990: O planejamento do SUS é ASCENDENTE (do nível local até o federal)."
+  },
+  {
+    "id": 44,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "O Programa de Assistência ao Trabalhador Rural (PRORURAL), executado pelo Fundo de Assistência ao Trabalhador Rural (FUNRURAL), foi instituído pela Lei Complementar nº 11/1971 e estendeu benefícios previdenciários aos trabalhadores rurais, que até então estavam excluídos da proteção previdenciária urbana.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "LC nº 11/1971: Instituição do PRORURAL/FUNRURAL para os trabalhadores rurais."
+  },
+  {
+    "id": 45,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.142/1990, os recursos do Fundo Nacional de Saúde (FNS) destinados a despesas de custeio e de capital do Ministério da Saúde, seus órgãos e entidades, da administração direta e indireta, bem como para cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal, serão repassados de forma regular e automática, independentemente de convênio ou instrumento congênere.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "Arts. 2º e 3º da Lei nº 8.142/1990: Repasses fundo a fundo regulares e automáticos sem exigência de convênio."
+  },
+  {
+    "id": 46,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Emenda Constitucional nº 1/1969 (frequentemente referida como Constituição de 1969) manteve a competência exclusiva da União para legislar sobre previdência social, consolidando o modelo centralizado de proteção social que vigorava durante o regime militar.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "EC 1/1969: Centralização da competência legislativa exclusiva na União."
+  },
+  {
+    "id": 47,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, entende-se por vigilância epidemiológica um conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "Art. 6º, § 1º da Lei nº 8.080/1990: Esse é o conceito de Vigilância Sanitária (e não Epidemiológica)."
+  },
+  {
+    "id": 48,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Emenda Constitucional nº 41/2003 alterou substancialmente o regime previdenciário dos servidores públicos, instituindo a contribuição previdenciária sobre os proventos de aposentadoria e pensões que superassem o teto do Regime Geral de Previdência Social (RGPS) e criando a regra da média aritmética para o cálculo dos benefícios, em substituição à integralidade plena para os novos ingressantes.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "EC 41/2003: Média contributiva e contribuição de inativos acima do teto do RGPS."
+  },
+  {
+    "id": 49,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme o Regulamento da Previdência Social (Decreto nº 3.048/1999) e a Lei Orgânica da Assistência Social, é vedada a acumulação do Benefício de Prestação Continuada (BPC/LOAS) com qualquer benefício no âmbito da seguridade social ou de outro regime, salvo os da assistência médica e da pensão especial de natureza indenizatória.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 20, § 4º da LOAS: Vedação de acumulação de BPC com benefícios previdenciários."
+  },
+  {
+    "id": 50,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, a integralidade de assistência, princípio do Sistema Único de Saúde (SUS), é entendida como um conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis de complexidade do sistema.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 7º, II da Lei nº 8.080/1990: Definição expressa do princípio da integralidade no SUS."
+  }
+]

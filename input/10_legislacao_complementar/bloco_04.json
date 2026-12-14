@@ -1,0 +1,82 @@
+[
+  {
+    "id": 31,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, o Subsistema de Atenção à Saúde Indígena é componente do Sistema Único de Saúde (SUS), devendo ser financiado pela União, com recursos de seu orçamento, cabendo aos Estados, Municípios e outras instituições governamentais e não governamentais atuar complementarmente no custeio e execução das ações.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Arts. 19-A e 19-C da Lei nº 8.080/1990: Subsistema de Saúde Indígena financiado pela União com complementação dos demais entes."
+  },
+  {
+    "id": 32,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Antes mesmo da publicação da Lei Eloy Chaves, em 1923, o Decreto Legislativo nº 3.724/1919 instituiu o seguro obrigatório contra acidentes do trabalho no Brasil, representando um importante antecedente histórico da proteção social nacional.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Decreto Legislativo nº 3.724/1919: Seguro obrigatório contra acidentes de trabalho e responsabilidade objetiva."
+  },
+  {
+    "id": 33,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme o Regulamento da Previdência Social (Decreto nº 3.048/1999), o benefício previdenciário não pode ser objeto de penhora, arresto ou sequestro, sendo nula de pleno direito a sua venda ou cessão, bem como a outorga de poderes irrevogáveis ou em causa própria para o seu recebimento, ressalvados os descontos expressamente autorizados por lei, como o pagamento de benefício além do devido e a pensão alimentícia determinada judicialmente.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 114 da Lei nº 8.213/91 e Art. 154 do Decreto nº 3.048/99: Impenhorabilidade do benefício com ressalva para descontos legais."
+  },
+  {
+    "id": 34,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, o atendimento e a internação domiciliares estão incluídos no âmbito do Sistema Único de Saúde (SUS) e somente poderão ser realizados por indicação médica, com expressa concordância do paciente e de sua família.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 19-I da Lei nº 8.080/1990: Atendimento domiciliar no SUS exige indicação médica e concordância expressa do paciente/família."
+  },
+  {
+    "id": 35,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Emenda Constitucional nº 20/1998 promoveu profunda reforma na Previdência Social brasileira, substituindo a antiga aposentadoria por tempo de serviço pela aposentadoria por tempo de contribuição e vedando a contagem de qualquer tempo de contribuição fictício.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "EC 20/1998: Substituiu tempo de serviço por tempo de contribuição e vedou tempo fictício."
+  },
+  {
+    "id": 36,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme a Lei nº 8.080/1990, os serviços de saúde do Sistema Único de Saúde (SUS), da rede própria ou conveniada, ficam obrigados a permitir a presença, junto à parturiente, de 1 (um) acompanhante durante todo o período de trabalho de parto, parto e pós-parto imediato, devendo esse acompanhante ser obrigatoriamente o cônjuge ou companheiro da gestante.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "Art. 19-J da Lei nº 8.080/1990: O acompanhante é indicado livremente pela parturiente (não precisa ser o cônjuge/companheiro)."
+  },
+  {
+    "id": 37,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, a incorporação, a exclusão ou a alteração pelo SUS de novos medicamentos, produtos e procedimentos, bem como a constituição ou a alteração de protocolo clínico ou de diretriz terapêutica, são atribuições do Ministério da Saúde, assessorado pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec).",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 19-Q da Lei nº 8.080/1990: Competência do Ministério da Saúde com assessoria da Conitec."
+  },
+  {
+    "id": 38,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "O Montepio Geral de Economia dos Servidores do Estado (MONGERAL), criado em 1835 durante o período regencial, é reconhecido pela doutrina previdenciária como a primeira entidade privada de previdência complementar (mutuária) instituída no Brasil.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "MONGERAL (1835): Primeira entidade privada de previdência complementar (mutuária) do Brasil."
+  },
+  {
+    "id": 39,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme a Lei nº 8.080/1990, a assistência terapêutica integral no âmbito do Sistema Único de Saúde (SUS) compreende a dispensação de medicamentos e produtos de interesse para a saúde cuja prescrição esteja em conformidade com as diretrizes terapêuticas definidas em protocolo clínico para a doença ou o agravo à saúde a ser tratado, bem como a oferta de procedimentos terapêuticos em regime domiciliar, ambulatorial e hospitalar.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 19-M da Lei nº 8.080/1990: Assistência terapêutica integral com medicamentos e procedimentos terapêuticos."
+  },
+  {
+    "id": 40,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme o Regulamento da Previdência Social (Decreto nº 3.048/1999), constatado o pagamento de benefício previdenciário além do devido por erro administrativo da própria Previdência Social, o desconto da importância paga a maior deverá ser feito de uma única vez no pagamento seguinte, independentemente do valor ou da boa-fé do segurado.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "Art. 154, §§ 2º e 3º do Dec. 3.048/99: Sem má-fé, desconto de pagamento indevido é parcelado em até 30% da renda mensal (não de uma só vez)."
+  }
+]

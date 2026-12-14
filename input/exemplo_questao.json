@@ -1,0 +1,12 @@
+{
+  "materia": "Direito Previdenciário",
+  "assunto": "Segurados Obrigatórios - Contribuinte Individual",
+  "banca": "CEBRASPE",
+  "ano": 2022,
+  "orgao": "INSS",
+  "cargo": "Técnico do Seguro Social",
+  "tipo": "CERTO_ERRADO",
+  "enunciado": "O ministro de confissão religiosa ou membro de instituto de vida consagrada, de congregação ou de ordem religiosa é segurado obrigatório da previdência social como contribuinte individual.",
+  "gabarito": "C",
+  "justificativa": "Art. 12, I, 'c' da Lei 8.212/91 e Art. 11, V, 'c' da Lei 8.213/91."
+}

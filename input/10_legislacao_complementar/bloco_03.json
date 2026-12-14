@@ -1,0 +1,82 @@
+[
+  {
+    "id": 21,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É vedado o recebimento conjunto de mais de uma aposentadoria no âmbito do Regime Geral de Previdência Social (RGPS), ressalvados os casos de direito adquirido.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "Art. 124, inciso II, da Lei nº 8.213/91: É vedado o recebimento conjunto de mais de uma aposentadoria no mesmo regime (RGPS)."
+  },
+  {
+    "id": 22,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É permitido o recebimento conjunto de salário-maternidade e auxílio por incapacidade temporária pela mesma segurada, desde que os fatos geradores dos dois benefícios ocorram simultaneamente.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 124, inciso IV, da Lei nº 8.213/91: Vedada a acumulação de salário-maternidade com auxílio por incapacidade temporária."
+  },
+  {
+    "id": 23,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "É vedado o recebimento conjunto de mais de uma pensão deixada por cônjuge ou companheiro, ressalvado o direito de opção pela mais vantajosa.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 124, inciso VI, da Lei nº 8.213/91: Vedada acumulação de duas pensões por morte de cônjuge no mesmo regime."
+  },
+  {
+    "id": 24,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "O Sistema Nacional de Previdência e Assistência Social (SINPAS), instituído na década de 1970, integrava diversas entidades com funções específicas, cabendo ao INAMPS a prestação de assistência médica e ao IAPAS a arrecadação, fiscalização e cobrança das contribuições previdenciárias.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Lei nº 6.439/1977: SINPAS com INAMPS (médica), IAPAS (arrecadação), INPS (benefícios)."
+  },
+  {
+    "id": 25,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, a igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie, e a divulgação de informações quanto ao potencial dos serviços de saúde e a sua utilização pelo usuário constituem princípios expressos do Sistema Único de Saúde (SUS).",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 7º, IV e VI da Lei nº 8.080/1990: Igualdade e divulgação como princípios expressos do SUS."
+  },
+  {
+    "id": 26,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Constituição Imperial de 1824 já previa expressamente a instituição dos \"socorros públicos\", constituindo a primeira referência constitucional brasileira à assistência social, embora ainda desvinculada de um sistema previdenciário contributivo.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 179, XXXI da CF/1824: Socorros públicos como matriz da assistência social."
+  },
+  {
+    "id": 27,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Constituição de 1891 foi a primeira carta constitucional brasileira a mencionar o termo \"aposentadoria\", prevendo-a exclusivamente para os funcionários públicos em caso de invalidez no serviço da Nação.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 75 da CF/1891: Primeira aparição do termo 'aposentadoria' em texto constitucional."
+  },
+  {
+    "id": 28,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "A Constituição Federal de 1946 inovou ao utilizar pela primeira vez a expressão \"previdência social\" em substituição ao termo \"seguro social\", que era empregado nas constituições anteriores.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "Art. 157, XVI da CF/1946: Substituiu 'seguro social' por 'previdência social'."
+  },
+  {
+    "id": 29,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "De acordo com a Lei nº 8.080/1990, a descentralização político-administrativa do Sistema Único de Saúde (SUS) obedece à direção única em cada esfera de governo, com ênfase na descentralização dos serviços para os municípios e na regionalização e hierarquização da rede de serviços de saúde.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 7º, IX da Lei nº 8.080/1990: Descentralização com municipalização e hierarquização da rede."
+  },
+  {
+    "id": 30,
+    "tema": "10. Legislação Complementar e Histórico",
+    "enunciado": "Conforme a Lei nº 8.142/1990, para receberem os recursos destinados à cobertura das ações e serviços de saúde a serem implementados pelos Municípios, Estados e Distrito Federal, esses entes devem contar, entre outros requisitos, com Fundo de Saúde, Conselho de Saúde e plano de saúde.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 4º da Lei nº 8.142/1990: Requisitos para repasse fundo a fundo."
+  }
+]

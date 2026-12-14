@@ -1,0 +1,82 @@
+[
+  {
+    "id": 51,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "Considere que Carlos, cidadão argentino domiciliado na Argentina, foi contratado em Buenos Aires por uma empresa brasileira para trabalhar como empregado na agência dessa empresa localizada na capital argentina. Nessa situação, Carlos é considerado segurado obrigatório do Regime Geral de Previdência Social (RGPS) na qualidade de empregado.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 11, I, 'c' da Lei nº 8.213/91: Trabalhador em filial no exterior só se filia ao RGPS se domiciliado e contratado no Brasil."
+  },
+  {
+    "id": 52,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "Considere que Mariana foi nomeada para exercer, em comissão, um cargo declarado em lei de livre nomeação e exoneração na Prefeitura de Nova Iguaçu (RJ), não possuindo vínculo efetivo com a administração pública. Nessa situação, Mariana é segurada obrigatória do Regime Geral de Previdência Social (RGPS) na qualidade de empregada.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 40, § 13 da CF/88 e Art. 11, I, 'g' da Lei nº 8.213/91: Cargo em comissão puro vincula-se ao RGPS como empregado."
+  },
+  {
+    "id": 53,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "Considere que Dona Helena contratou uma diarista para realizar serviços de limpeza em sua residência duas vezes por semana, mediante pagamento por dia trabalhado, sem finalidade lucrativa para a contratante. Nessa situação, a trabalhadora enquadra-se como segurada obrigatória do RGPS na qualidade de empregada doméstica.",
+    "gabarito": "E",
+    "resultado": "ERROU",
+    "explicacao": "LC 150/2015: Empregado doméstico exige mais de 2 dias por semana (3 ou mais). Diarista de até 2 dias é contribuinte individual."
+  },
+  {
+    "id": 54,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "O ministro de confissão religiosa e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa são segurados obrigatórios do Regime Geral de Previdência Social (RGPS) na categoria de contribuinte individual.",
+    "gabarito": "C",
+    "resultado": "ERROU",
+    "explicacao": "Art. 11, V, 'c' da Lei nº 8.213/91: Ministros de confissão religiosa são segurados obrigatórios na categoria de contribuinte individual."
+  },
+  {
+    "id": 55,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "O trabalhador avulso é aquele que, sindicalizado ou não, presta serviço de natureza urbana ou rural a diversas empresas, sem vínculo empregatício, com a intermediação obrigatória do órgão gestor de mão de obra (OGMO) ou do sindicato da categoria.",
+    "gabarito": "C",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 11, VI da Lei nº 8.213/91: Definição expressa do trabalhador avulso (com intermediação obrigatória de OGMO ou sindicato)."
+  },
+  {
+    "id": 56,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "Considere que Pedro é produtor rural proprietário de um imóvel rural com área equivalente a 5 módulos fiscais, onde explora atividade agropecuária exclusivamente em regime de economia familiar, sem empregados permanentes. Nessa situação, Pedro enquadra-se como segurado especial do Regime Geral de Previdência Social (RGPS).",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 11, VII, 'a', 1 da Lei nº 8.213/91: Limite máximo para segurado especial é de até 4 módulos fiscais. Com 5 módulos, enquadra-se como contribuinte individual."
+  },
+  {
+    "id": 57,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "O segurado especial perde essa condição caso contrate trabalhadores temporários para auxiliar na safra, ainda que a contratação ocorra por período inferior a 120 dias no ano civil.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 11, § 7º da Lei nº 8.213/91: Permissão de até 120 pessoas/dia no ano civil sem perda da condição de segurado especial."
+  },
+  {
+    "id": 58,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "Pode filiar-se facultativamente ao Regime Geral de Previdência Social (RGPS), mediante contribuição, o maior de 14 (quatorze) anos de idade que não esteja exercendo atividade remunerada que o enquadre como segurado obrigatório da previdência social.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 201, § 5º da CF/88 e Dec. 3.048/99 art. 11: Idade mínima para facultativo é 16 anos (14 anos apenas para menor aprendiz empregado)."
+  },
+  {
+    "id": 59,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "É permitida a filiação ao Regime Geral de Previdência Social (RGPS), na qualidade de segurado facultativo, de servidor público titular de cargo efetivo vinculado a Regime Próprio de Previdência Social (RPPS) que deseje complementar sua futura aposentadoria.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 201, § 5º da CF/88: Vedada a filiação de participante de RPPS como segurado facultativo no RGPS."
+  },
+  {
+    "id": 60,
+    "tema": "02. Segurados e Dependentes",
+    "enunciado": "De acordo com a Lei nº 8.213/1991, os pais do segurado integram a segunda classe de dependentes do Regime Geral de Previdência Social (RGPS) e têm sua dependência econômica presumida, dispensando-se a comprovação.",
+    "gabarito": "E",
+    "resultado": "ACERTOU",
+    "explicacao": "Art. 16, II e § 4º da Lei nº 8.213/91: Pais integram a 2ª classe e sua dependência econômica deve ser comprovada (apenas 1ª classe é presumida)."
+  }
+]
